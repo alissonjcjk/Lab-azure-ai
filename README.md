@@ -30,6 +30,17 @@ O que eu achei mais interessante:
 
 ---
 
+## 📸 Prints da Prática no Azure
+
+Aqui estão algumas capturas de tela mostrando os recursos em funcionamento lá no portal do Azure durante a realização deste laboratório:
+
+![Demonstração 1](images/Screenshot_521.png)
+![Demonstração 2](images/Screenshot_522.png)
+![Demonstração 3](images/Screenshot_523.png)
+![Demonstração 4](images/Screenshot_524.png)
+
+---
+
 ## Como usar esse repositório
 
 Se você também tá precisando de um material extra pra estudar, fica à vontade!
